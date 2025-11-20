@@ -1,0 +1,115 @@
+Source,Target,weight
+account executive ai solutions,machine learning,1
+ai engineer,flask,1
+ai engineer,machine learning,3
+ai engineer,nlp,2
+ai engineer,node.js,1
+ai engineer,python,1
+ai prompt specialist,machine learning,1
+api management engineer,javascript,1
+aws expert software engineer,react.js,1
+back end developer,aws,1
+back end developer,gcp,1
+back end developer,git,1
+back end developer,java,2
+back end developer,javascript,3
+back end developer,mysql,2
+back end developer,php,4
+back end developer,python,1
+back end developer golang,git,2
+back end developer golang,grpc,1
+back end developer golang,postgresql,1
+backend developer,aws,1
+backend developer,docker,3
+backend developer,gcp,1
+backend developer,git,4
+backend developer,java,8
+backend developer,laravel,4
+backend developer,mongodb,4
+backend developer,mysql,6
+backend developer,node.js,2
+backend developer,php,5
+backend developer,postgresql,4
+backend developer,python,3
+backend developer,redis,3
+backend developer,spring boot,1
+backend golang,kubernetes,2
+backend java,java,1
+backend php laravel developer,python,2
+cloud engineer,aws,8
+cloud engineer,gcp,1
+cloud engineer aws,python,1
+computer vision ai vision labeller engineer,git,1
+cybersecurity engineer,lan,6
+data ai,aws,1
+data analyst,google sheets,1
+data analyst,python,3
+data analyst financian industry,python,2
+data analyst power platform engineer,python,1
+database engineer,postgresql,1
+devops,azure,1
+devops,docker,1
+devops,jenkins,1
+devops,kubernetes,1
+devops consultant,jenkins,1
+devops engineer,ansible,8
+devops engineer,aws,11
+devops engineer,docker,6
+devops engineer,gcp,6
+devops engineer,jenkins,4
+devops engineer,linux,7
+devops engineer on site in bali,kubernetes,1
+devops engineer part time,aws,1
+devsecops engineer,ansible,3
+flutter developer,rest api,2
+flutter developer fnb industry,php,1
+full stack developer,aws,2
+full stack developer,git,1
+full stack developer,javascript,3
+full stack developer,laravel,6
+full stack developer,node.js,5
+full stack developer,php,2
+full stack developer,react.js,1
+full stack developer,typescript,1
+full stack developer ai automations,javascript,1
+full stack engineer ai powered software,mongodb,1
+full stack software engineer,mongodb,1
+full stack software engineer,node.js,2
+fullstack web developer laravel expert,mysql,2
+head of software engineer,mysql,1
+iot application engineer software engineering,python,1
+iot fullstack developer middle level,react.js,1
+it batch java backend devops read deskripsi,docker,1
+it batch java backend devops read deskripsi,java,1
+it data analyst,python,1
+java software engineer,aws,1
+llm engineer,nlp,1
+lowongan full stack developer node js,aws,2
+machine learning engineer,machine learning,1
+machine learning engineer,nlp,2
+network engineer,lan,2
+network engineer,networking,4
+network engineer network security engineer banking industry,python,2
+network security consultant,lan,3
+operations engineer,machine learning,1
+security analyst,linux,5
+site reliability engineer,linux,4
+software engineer,aws,1
+software engineer,c#,5
+software engineer,git,4
+software engineer,java,2
+software engineer,javascript,3
+software engineer,mysql,1
+software engineer,node.js,6
+software engineer,postgresql,6
+software engineer,python,3
+software engineer,rest api,1
+software qa automation engineer,java,1
+system administrator,kubernetes,1
+system engineer,linux,5
+system engineer,networking,1
+system operation engineer,linux,2
+web developer,laravel,1
+web developer,mysql,2
+web developer,node.js,1
+web developer,react.js,1
